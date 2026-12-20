@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Praktikum Mandiri - Pengolah Nilai Mahasiswa</title></head>
+<body>
+  <h2>Praktikum Basic JavaScript</h2>
+  <p>Lihat hasil melalui Console (F12).</p>
+  <script>
+    // Praktikum mandiri: pengolah nilai mahasiswa
+    function prosesNilai(nama, tugas, uts, uas) {
+      const akhir = tugas * 0.30 + uts * 0.30 + uas * 0.40;
+      let status;
+
+      if (akhir >= 60) {
+        status = "LULUS";
+      } else {
+        status = "TIDAK LULUS";
+      }
+
+      console.log("Nama mahasiswa:", nama);
+      console.log("Nilai akhir:", akhir);
+      console.log("Status kelulusan:", status);
+    }
+
+    // Contoh pengujian pada modul
+    prosesNilai("Fatih Abdullah Azzam", 80, 70, 90);
+
+    // Pengujian tambahan (nilai rendah)
+    prosesNilai("Mahasiswa Contoh", 40, 50, 45);
+  </script>
+</body>
+</html>

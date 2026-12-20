@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Sesi 3 - Operator dan Perhitungan</title></head>
+<body>
+  <h2>Praktikum Basic JavaScript</h2>
+  <p>Lihat hasil melalui Console (F12).</p>
+  <script>
+    // Kode sesuai modul
+    const tugas = 80;
+    const uts = 75;
+    const uas = 90;
+    const akhir = tugas * 0.30 + uts * 0.30 + uas * 0.40;
+
+    console.log("Nilai akhir:", akhir);
+    console.log("Lulus:", akhir >= 60);
+
+    // Latihan modifikasi: UAS diubah menjadi 50
+    console.log("--- Latihan modifikasi ---");
+    const uasBaru = 50;
+    const akhirBaru = tugas * 0.30 + uts * 0.30 + uasBaru * 0.40;
+
+    console.log("Nilai akhir:", akhirBaru);
+    console.log("Lulus:", akhirBaru >= 60);
+
+    // Mencoba operator + - * / %
+    const a = 17;
+    const b = 5;
+    console.log("a + b =", a + b);
+    console.log("a - b =", a - b);
+    console.log("a * b =", a * b);
+    console.log("a / b =", a / b);
+    console.log("a % b =", a % b);
+  </script>
+</body>
+</html>

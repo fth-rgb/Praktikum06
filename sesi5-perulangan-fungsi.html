@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Sesi 5 - Perulangan dan Fungsi</title></head>
+<body>
+  <h2>Praktikum Basic JavaScript</h2>
+  <p>Lihat hasil melalui Console (F12).</p>
+  <script>
+    // Kode sesuai modul
+    function hitungDiskon(harga, persen) {
+      return harga - (harga * persen / 100);
+    }
+
+    for (let i = 1; i <= 3; i++) {
+      const harga = i * 10000;
+      const bayar = hitungDiskon(harga, 10);
+      console.log("Barang", i, "Harga:", harga, "Bayar:", bayar);
+    }
+  </script>
+</body>
+</html>

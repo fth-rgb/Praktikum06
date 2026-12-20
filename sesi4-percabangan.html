@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Sesi 4 - Percabangan</title></head>
+<body>
+  <h2>Praktikum Basic JavaScript</h2>
+  <p>Lihat hasil melalui Console (F12).</p>
+  <script>
+    // Kode sesuai modul
+    const nilai = 78;
+    let kategori;
+
+    if (nilai >= 85) {
+      kategori = "A";
+    } else if (nilai >= 70) {
+      kategori = "B";
+    } else if (nilai >= 60) {
+      kategori = "C";
+    } else {
+      kategori = "D";
+    }
+
+    console.log("Nilai:", nilai);
+    console.log("Kategori:", kategori);
+
+    // Latihan modifikasi: uji nilai 92, 65, dan 45
+    console.log("--- Latihan modifikasi ---");
+    const daftarNilai = [92, 65, 45];
+
+    for (const n of daftarNilai) {
+      let k;
+      if (n >= 85) {
+        k = "A";
+      } else if (n >= 70) {
+        k = "B";
+      } else if (n >= 60) {
+        k = "C";
+      } else {
+        k = "D";
+      }
+      console.log("Nilai:", n, "Kategori:", k);
+    }
+  </script>
+</body>
+</html>
